@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bar Chart — ICE9</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Bar chart viewer" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="logo">ICE9</span>
+        <span class="brand-text"><span class="assignment">CSCE 5320 Assignment</span></span>
+      </a>
+    </header>
+
+    <main class="card">
+      <h1>Bar Chart</h1>
+      <p class="muted">Below are two bar chart variants. Click Back to return to the gallery.</p>
+
+      <section class="viz-section">
+        <h2>Stacked Bar Chart</h2>
+        <img class="viz-img" src="assest/images/stacked_bar_chart.png" alt="Stacked bar chart showing categories and sub-category composition">
+        <p class="viz-caption muted">Stacked bar chart illustrating the composition of COVID-19 cases (active, recovered, and deaths) across different WHO regions.</p>
+      </section>
+
+      <section class="viz-section">
+        <h2>Grouped Bar Chart</h2>
+        <img class="viz-img" src="assest/images/grouped_bar_chart.png" alt="Grouped bar chart comparing sub-groups side by side across categories">
+        <p class="viz-caption muted">Grouped bar chart comparing daily COVID-19 totals (new cases, new deaths, and new recovered) side-by-side for various WHO regions.</p>
+      </section>
+
+      <div style="margin-top:18px">
+        <a class="button" href="index.html">← Back</a>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <div>© <span id="year"></span> ICE9 — Built with plain HTML</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

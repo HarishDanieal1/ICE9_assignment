@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Line Chart — ICE9</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Line chart viewer" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="logo">ICE9</span>
+        <span class="brand-text"><span class="assignment">CSCE 5320 Assignment</span></span>
+      </a>
+    </header>
+
+    <main class="card">
+      <h1>Line Chart</h1>
+      <p class="muted">Below are two area/line chart variants. Click Back to return to the gallery.</p>
+
+      <section class="viz-section">
+        <h2>Line Chart (unoptimized)</h2>
+        <img class="viz-img" src="assest/images/single_line_chart.png" alt="Stacked area chart unoptimized">
+        <p class="viz-caption muted">Line chart displaying daily new COVID-19 cases on a log scale, plotted against countries sorted by total confirmed cases..</p>
+      </section>
+
+      <section class="viz-section">
+        <h2>Line Chart (optimized)</h2>
+        <img class="viz-img" src="assest/images/Multi_line_chart.png" alt="Optimized stacked area chart">
+        <p class="viz-caption muted">Line chart comparing daily COVID-19 changes (new cases, new recovered, new deaths) on a log scale across countries sorted by total confirmed cases.</p>
+      </section>
+
+      <div style="margin-top:18px">
+        <a class="button" href="index.html">← Back</a>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <div>© <span id="year"></span> ICE9 — Built with plain HTML</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

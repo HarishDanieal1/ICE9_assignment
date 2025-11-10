@@ -1,0 +1,248 @@
+/* styles extracted from index.html - consolidated into this external stylesheet */
+
+:root {
+  --bg: #f7f9fc;
+  --card: #fff;
+  --accent: #0366d6;
+  --muted: #6b7280;
+  --radius: 10px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: #111;
+}
+
+.container {
+  /* increased container width for wider layouts */
+  max-width: 1200px;
+  margin: 48px auto;
+  padding: 28px 24px; /* slightly larger vertical padding */
+  border: 1px solid rgba(1, 2, 5, 0.06); /* subtle border around page container */
+  border-radius: 12px;
+  border-color: #5d3e3e;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* keep logo/text on the left */
+  gap: 16px;
+  padding: 8px 0; /* subtle vertical spacing inside the header */
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand-text .assignment {
+  font-size: 14px;
+  color: var(--muted);
+  margin-left: 2px;
+  font-weight: 600;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--accent), #6bb0ff);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+/* page hero */
+.hero {
+  display: block;
+  text-align: center;
+  padding: 24px 12px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 36px;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.hero p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+/* visualization cards */
+.grid {
+  display: flex;
+  gap: 28px;
+  justify-content: flex-start; /* align items from the left when scrolling */
+  margin-top: 36px;
+  flex-wrap: nowrap; /* keep all items on a single row */
+  overflow-x: auto; /* allow horizontal scrolling when items overflow */
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 8px;
+}
+
+.viz-card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 28px 24px;
+  width: 300px;
+  box-shadow: 0 10px 30px rgba(16,24,40,0.08);
+  text-align: center;
+  flex: 0 0 auto; /* prevent shrinking so each card keeps its width */
+  border: 2px solid transparent;
+  transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* interactive visuals for cards */
+.card-body {
+  outline: none;
+  cursor: pointer;
+  display: block;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card-body:focus-visible {
+  box-shadow: 0 0 0 4px rgba(3,102,214,0.12);
+  border-radius: 10px;
+}
+
+.card-body:hover {
+  transform: translateY(-6px) scale(1.01);
+}
+
+/* highlight the whole card on hover or when focused via keyboard */
+.viz-card:hover,
+.viz-card:focus-within {
+  border-color: var(--accent);
+  background-color: rgba(3,102,214,0.03);
+  box-shadow: 0 18px 36px rgba(16,24,40,0.12);
+}
+
+.viz-card:hover .card-body h3,
+.viz-card:focus-within .card-body h3 {
+  color: var(--accent);
+}
+
+.viz-card.expanded .card-body {
+  transform: translateY(-8px) scale(1.02);
+}
+
+.details {
+  display: none;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  transition: max-height 260ms ease, opacity 200ms ease;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+}
+
+.viz-card.expanded .details {
+  display: block;
+  opacity: 1;
+  max-height: 200px;
+}
+
+.viz-card h3 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 22px;
+}
+
+.viz-card p {
+  color: var(--muted);
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* small utilities */
+.muted { color: var(--muted); }
+
+footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+
+.bottom-bar { background: linear-gradient(90deg,#0749a8,#0b63ce); color:#fff; padding:14px 0; margin-top:28px; border-radius:6px; text-align:center }
+
+a.button { display:inline-block; padding:10px 16px; background:var(--accent); color:#fff; border-radius:8px; text-decoration:none; font-weight:600 }
+
+/* image styling for visualization pages */
+.viz-img {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  display: block;
+  margin: 10px auto 6px auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(16,24,40,0.08);
+}
+.viz-caption { max-width: 900px; margin: 0 auto 18px auto; }
+
+/* layout helper: center a standalone visualization row */
+.viz-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+@media (max-width:800px) {
+  .grid { flex-direction: column; align-items: center; }
+  .hero h1 { font-size: 28px; }
+  header { flex-direction: column; align-items: flex-start; }
+}
+
+/* styles that were inline in the body - consolidated */
+/* expand page container to use the full viewport */
+
+/* enlarge hero area to match the full-width container (kept responsive rules) */
+.container { padding-top: 48px; padding-bottom: 48px; }
+.hero {
+  padding: 64px 12px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.hero h1 { font-size: 48px; line-height: 1.05; }
+
+@media (max-width:800px){
+  .container { padding: 32px; }
+  .hero { padding: 40px 12px; min-height: 280px; }
+  .hero h1 { font-size: 34px; }
+}
+
+/* force the visualization grid to stay on a single horizontal line when desired */
+
+
+/* horizontal scroller behaviour enabled above; cards won't shrink */
+

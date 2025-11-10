@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stacked Plots — ICE9</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Stacked plots example" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="logo">ICE9</span>
+        <span class="brand-text"><span class="assignment">CSCE 5320 Assignment</span></span>
+      </a>
+    </header>
+
+    <main class="card">
+      <h1>Stacked Plots</h1>
+      <p class="muted">Below is the optimized scatter plot (same preview as on the gallery).</p>
+
+     <section class="viz-section">
+        <h2>Stacked Area (unoptimized)</h2>
+        <img class="viz-img" src="assest/images/stackedArea_without_optimize.png" alt="Stacked area chart unoptimized">
+        <p class="viz-caption muted">Stacked area chart displaying the composition of COVID-19 cases (recovered, active, and deaths) across countries, sorted by total confirmed cases.</p>
+      </section>
+
+      <section class="viz-section">
+        <h2>Stacked Area (optimized)</h2>
+        <img class="viz-img" src="assest/images/StackedArea.png" alt="Optimized stacked area chart">
+        <p class="viz-caption muted">Stacked area chart showing COVID-19 case composition (recovered, active, deaths) by country, using a log scale for total cases.</p>
+      </section>
+
+      <div style="margin-top:18px">
+        <a class="button" href="index.html">← Back</a>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <div>© <span id="year"></span> ICE9 — Built with plain HTML</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scatter Plot — ICE9</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Scatter plot viewer" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="logo">ICE9</span>
+        <span class="brand-text"><span class="assignment">CSCE 5320 Assignment</span></span>
+      </a>
+    </header>
+
+    <main class="card">
+      <h1>Scatter Plot</h1>
+      <p class="muted">Below are two scatter plot variants. Click Back to return to the gallery.</p>
+
+      <section class="viz-section">
+        <h2>Scatter Plot (without optimization)</h2>
+        <img class="viz-img" src="assest/images/scatterplot_without_optimization.png" alt="Scatter plot without optimization">
+        <p class="viz-caption muted">stacked area chart showing the log-scale composition of COVID-19 cases (Recovered, Active, Deaths), sorted by country from fewest cases to most.</p>
+      </section>
+
+      <section class="viz-section">
+        <h2>Scatter Plot (with optimization)</h2>
+        <img class="viz-img" src="assest/images/Scattor_plot_with_optimization.png" alt="Scatter plot with optimization">
+        <p class="viz-caption muted">Log-log scatter plot comparing COVID-19 confirmed vs. recovered cases, with points colored by WHO region and sized by total deaths.</p>
+      </section>
+
+      <div style="margin-top:18px">
+        <a class="button" href="index.html">← Back</a>
+      </div>
+    </main>
+  <footer>
+    <div>© <span id="year"></span> ICE9 — Built with plain HTML</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

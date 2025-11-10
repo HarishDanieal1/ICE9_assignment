@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ICE9 — Project</title>
+    <meta name="description" content="Simple plain HTML starter for ICE9 project." />
+    <link rel="stylesheet" href="styles.css">
+    
+    </head>
+ 
+    <body>
+
+        <div class="container">
+                    <header>
+                        <a class="brand" href="#">
+                            <span class="logo">ICE9</span>
+                            <span class="brand-text">
+                                <span class="assignment">CSCE 5320 Assignment</span>
+                            </span>
+                        </a>
+                    </header>
+            <section class="hero">
+                <h1>Scientific Data Visualization</h1>
+                <div>
+                    <div class="grid" role="list" aria-label="visualizations">
+                        <!-- cards link to dedicated pages below -->
+                                    <a class="viz-card" role="listitem" href="scatterplot.html">
+                                        <div class="card-body">
+                                            <h3>Scatter Plot</h3>
+                                            <p class="muted">You can add short description of that plot here.</p>
+                                        </div>
+                                    </a>
+
+                                    <a class="viz-card" role="listitem" href="linechart.html">
+                                        <div class="card-body">
+                                            <h3>Line chart</h3>
+                                            <p class="muted">You can add short description of that plot here.</p>
+                                        </div> 
+                                    </a>
+
+                                    <a class="viz-card" role="listitem" href="barplot.html">
+                                        <div class="card-body">
+                                            <h3>Bar chart</h3>
+                                            <p class="muted">You can add short description of that plot here.</p>
+                                        </div>                 
+                                    </a>
+                    </div>
+                </div>
+                                <div>
+                    <div class="grid" role="list" aria-label="visualizations">
+                        <!-- cards link to dedicated pages below -->
+                                    <a class="viz-card" role="listitem" href="stacked_plots.html">
+                                        <div class="card-body">
+                                            <h3>Stacked Plots</h3>
+                                            <p class="muted">You can add short description of that plot here.</p>
+                                        </div>
+                                    </a>
+                    </div>
+            </section>
+        </div>
+
+        <footer>
+            <div>© <span id="year"></span> ICE9 — Built with plain HTML</div>
+        </footer>
+
+        <script>
+        // set current year only (navigation handled by links)
+        document.getElementById('year').textContent = new Date().getFullYear();
+        </script>
+    </body>
+    </html>
